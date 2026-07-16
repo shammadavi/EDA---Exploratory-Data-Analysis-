@@ -117,7 +117,9 @@ The project includes the following visualizations:
 
 ## 3️⃣ Gender vs Churn
 
-![Gender vs Churn](images/gender_vs_churn.png)
+![Gender vs Churn]<img width="912" height="651" alt="Churn by gender" src="https://github.com/user-attachments/assets/72c01c49-e106-47f5-898a-540048117827" />
+
+
 
 ---
 
